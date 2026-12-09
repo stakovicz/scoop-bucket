@@ -1,13 +1,13 @@
 {
-    "version": "0.6.1",
+    "version": "0.7.0",
     "description": "Vector editor",
     "homepage": "https://stakovicz.github.io/plume/",
     "license": "MIT",
     "notes": "Plume needs Microsoft Edge WebView2, included in Windows 11 and updated Windows 10.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stakovicz/plume/releases/download/v0.6.1/Plume_0.6.1_x64_en-US.msi",
-            "hash": "a0a2bb76d322dc20e0e40d283c8b5b6867f2414d011c5c0712470c17ab09217e"
+            "url": "https://github.com/stakovicz/plume/releases/download/v0.7.0/Plume_0.7.0_x64_en-US.msi",
+            "hash": "61d3927d74a5d04a56ae3e1e78ca11492cc1e501c75de092ad1ffc909646b72b"
         }
     },
     "extract_dir": "PFiles\\Plume",
